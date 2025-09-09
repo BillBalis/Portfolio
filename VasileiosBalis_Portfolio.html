@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vasileios Balis — Game Designer Portfolio</title>
+  <meta name="description" content="Game-styled, professional portfolio of Vasileios Balis, Game Designer." />
+  <link rel="icon" href="favicon.ico" />
+  <style>
+    :root {
+      --bg:#0e0f13; --panel:#151822; --ink:#e6e9f2; --muted:#9aa3b2;
+      --acc:#7cf0b5; --acc2:#7db2ff; --grid:8px; --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --sans: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+    *{box-sizing:border-box} html,body{height:100%}
+    body{
+      margin:0; background: radial-gradient(1200px 800px at 70% -10%, rgba(125,178,255,.08), transparent),
+                          radial-gradient(900px 700px at -20% 120%, rgba(124,240,181,.08), transparent), var(--bg);
+      color:var(--ink); font:16px/1.6 var(--sans)
+    }
+    a{color:var(--acc2); text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{max-width:1100px; margin:0 auto; padding:32px 16px}
+    header{display:flex; align-items:center; justify-content:space-between; margin-bottom:24px}
+    .brand{display:flex; align-items:center; gap:10px}
+    .brand .logo-icon{width:48px; height:48px; border-radius:12px; box-shadow:var(--shadow); display:grid; place-items:center; background:linear-gradient(145deg, #0f1425, #1b2238); border:1px solid #2a3246}
+    .brand .logo-icon svg{width:36px; height:36px; display:block}
+    .brand .logo-icon .shine{fill:url(#grad1)}
+    .brand .logo-icon .badge{fill:#1f2a44; stroke:#7db2ff; stroke-width:1.5}
+    .brand .logo-icon .crosshair{stroke:#7cf0b5; stroke-width:1.5; stroke-linecap:round}
+    .brand .logo-icon .initials{fill:#e6e9f2; font:700 14px var(--mono); letter-spacing:.5px}
+
+    nav{display:flex; gap:16px; flex-wrap:wrap}
+    .btn{padding:10px 14px; border-radius:14px; border:1px solid #2a3246; background:#1b1f2e; color:var(--ink); box-shadow:var(--shadow)}
+    .btn.primary{background:#22344a; border-color:#3a5677}
+
+    .card{background:#151822; border:1px solid #2a3246; border-radius:var(--radius); padding:24px; box-shadow:var(--shadow); margin-bottom:16px}
+    .room-title{display:flex; align-items:center; gap:10px; margin:0 0 12px}
+    .gem{width:10px; height:10px; border-radius:50%; background:linear-gradient(135deg,var(--acc),#c6ffe6); box-shadow:0 0 0 4px rgba(124,240,181,.18)}
+    .kicker{font:600 .8rem var(--mono); color:var(--acc); text-transform:uppercase}
+
+    .grid{display:grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap:16px}
+    .thumb{aspect-ratio:16/9; width:100%; border-radius:12px; border:1px solid #2b3450; background:#0c1120; overflow:hidden}
+    .thumb iframe{width:100%; height:100%; display:block; border:0}
+    .meta{color:var(--muted); font-size:.9rem}
+
+    footer.site{opacity:.8; margin:40px 0 20px; font-size:.9rem; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo-icon" aria-label="VB game logo">
+          <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7db2ff"/>
+                <stop offset="100%" stop-color="#7cf0b5"/>
+              </linearGradient>
+            </defs>
+            <path class="badge" d="M12,20 L32,8 L52,20 L52,40 L32,52 L12,40 Z" />
+            <path class="shine" d="M12,20 L32,8 L52,20 L48,22 L32,14 L16,22 Z" opacity="0.35"/>
+            <g class="crosshair" opacity=".9">
+              <circle cx="48" cy="18" r="3" fill="none"/>
+              <line x1="48" y1="12" x2="48" y2="15" />
+              <line x1="48" y1="21" x2="48" y2="24" />
+              <line x1="42" y1="18" x2="45" y2="18" />
+              <line x1="51" y1="18" x2="54" y2="18" />
+            </g>
+            <text class="initials" x="20" y="37">VB</text>
+          </svg>
+        </div>
+        <h1>Vasileios Balis<span style="opacity:.55"> · Game Designer</span></h1>
+      </div>
+      <nav>
+        <a class="btn" href="#about">Start Game</a>
+        <a class="btn" href="#skills">Skills</a>
+        <a class="btn" href="#projects">Quests</a>
+        <a class="btn" href="#education">Guild Log</a>
+        <a class="btn primary" href="#contact">Join the Party</a>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h3 class="room-title"><span class="gem"></span> <span class="kicker">Start Game</span></h3>
+      <div class="card">
+        <p>I am <strong>Vasileios Balis</strong>, a Game Designer focused on systems design, level design, and creating engaging gameplay experiences. I have experience in <strong>Unreal Engine 5</strong>, Unity, narrative design, and balancing. My goal is to combine technical thinking with creativity to deliver games with clear loops, smooth onboarding, and meaningful progression.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3 class="room-title"><span class="gem"></span> <span class="kicker">Skills / Stats</span></h3>
+      <div class="card">
+        <ul>
+          <li><strong>Systems Design:</strong> Core loops, progression, balance</li>
+          <li><strong>Level Design:</strong> Flow, pacing, blockouts, enemy placement</li>
+          <li><strong>Unreal Engine 5 / Blueprints:</strong> Gameplay abilities, UI, AI logic</li>
+          <li><strong>Unity / C#:</strong> Prototyping, tools, FSMs</li>
+          <li><strong>Narrative Design:</strong> Branching dialogue, quest text</li>
+          <li><strong>Collaboration:</strong> Documentation, pitching, teamwork</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h3 class="room-title"><span class="gem"></span> <span class="kicker">Quests Completed</span></h3>
+      <div class="grid">
+        <article class="card quest">
+          <div class="thumb">
+            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/941JsxozQPU" title="Suicide Mission Z" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <h4>Suicide Mission Z</h4>
+          <p class="meta">Unreal Engine 5 · FPS Action Game · Role: Solo Developer (Design, Programming, Art, Audio)</p>
+          <p><strong>Description:</strong> Suicide Mission Z is a completed action FPS Game developed as my bachelor thesis, graded 10/10. The game is set in a city near a factory that exploded, releasing a toxic gas that turned people into zombies. The main character is Trey, an experienced agent, who must enter the city, search for his missing teammates, and find the instructions for the antidote hidden there. The project emphasizes intense combat, immersive atmosphere, and a clear mission‑driven structure.</p>
+        </article>
+
+        <article class="card quest">
+          <div class="thumb">
+            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/szYh2uQJD_M" title="Weapon Attachment System Prototype" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <h4>Weapon Attachment System Prototype</h4>
+          <p class="meta">Unreal Engine 5 · Prototype · Role: Solo Developer</p>
+          <p><strong>Description:</strong> A prototype FPS project showcasing a weapon system with three different firearms and interchangeable attachments. Attachments include a suppressor that changes the firing sound and reduces damage, and a scope that can be equipped or removed dynamically. The system demonstrates how attachments can affect audiovisual feedback and gameplay parameters.</p>
+        </article>
+
+        <article class="card quest">
+          <div class="thumb">
+            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/jqTqOyBj8lw" title="Night Shift" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <h4>Night Shift</h4>
+          <p class="meta">Unity · Mini‑Game · Role: Solo Developer</p>
+          <p><strong>Description:</strong> My very first game project, titled <em>Night Shift</em>, developed in Unity as a university course assignment and graded 8/10. The game features a soldier who must collect three medals, eliminate all zombies, and escape using a car. It combines simple objectives with action gameplay and served as my introduction to full game creation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h3 class="room-title"><span class="gem"></span> <span class="kicker">Guild Log</span></h3>
+      <div class="card">
+        <ul>
+          <li><strong>University of Thessaly</strong> — Informatics and Telecommunications (Graduated 2024).</li>
+          <li>Workshops: Level Design, Systems Balancing, Narrative Design.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3 class="room-title"><span class="gem"></span> <span class="kicker">Join the Party</span></h3>
+      <div class="card">
+        <p>If you would like to see code samples, design docs or playable builds, feel free to contact me.</p>
+        <div class="cta" style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="mailto:vasilisbalis@yahoo.gr">✉ vasilisbalis@yahoo.gr</a>
+          <a class="btn" href="tel:+306940986676">☎ +30 6940 986 676</a>
+          <a class="btn" href="https://www.linkedin.com/in/%CE%B2%CE%B1%CF%83%CE%AF%CE%BB%CE%B7%CF%82-%CE%BC%CF%80%CE%B1%CE%BB%CE%AE%CF%82-683a6b379">🌐 LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site">© <span id="year"></span> Vasileios Balis — Portfolio v1.0 · Built with vanilla HTML/CSS (works offline).</footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
